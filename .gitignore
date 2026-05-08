@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+*.pyc
+data/raw_midi/
+data/processed_pianoroll/*.npy
+data/processed_tokens/*.npy
+outputs/**/*.pt
+outputs/**/*.pkl
+outputs/**/*.mid
+outputs/**/*.midi
+.DS_Store

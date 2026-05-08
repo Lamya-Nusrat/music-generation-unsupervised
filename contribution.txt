@@ -1,0 +1,34 @@
+---
+
+## Group Members
+
+### Nusrat Lamya Faruk  
+Department of Computer Science and Engineering  
+BRAC University  
+Email: nusrat.lamya.faruk@g.bracu.ac.bd  
+
+### MD. Tauhidul Islam  
+Department of Computer Science and Engineering  
+BRAC University  
+Email: md.tauhidul.islam@g.bracu.ac.bd  
+
+---
+
+## Individual Contributions
+
+### Nusrat Lamya Faruk
+
+- Organized the Groove MIDI Dataset and prepared the Task 1 single-style subset.
+- Implemented MIDI preprocessing for piano-roll and token representations.
+- Implemented the Random Note Generator and Markov Chain baselines.
+- Implemented and trained the Task 1 LSTM Autoencoder.
+- Generated Autoencoder MIDI samples and checked output validity.
+
+### MD. Tauhidul Islam
+
+- Implemented and trained the Task 2 Variational Autoencoder.
+- Generated VAE samples and latent interpolation outputs.
+- Implemented and trained the Task 3 Transformer generator.
+- Evaluated models using automatic metrics and Transformer perplexity.
+
+---

@@ -1,0 +1,12 @@
+Dataset EDA Summary
+===================
+Total MIDI files analyzed: 1150
+Failed files: 0
+Average duration: 44.48 seconds
+Median duration: 4.35 seconds
+Minimum duration: 0.68 seconds
+Maximum duration: 1394.17 seconds
+Average note count: 387.39
+Median note count: 27.00
+Minimum note count: 3
+Maximum note count: 11513

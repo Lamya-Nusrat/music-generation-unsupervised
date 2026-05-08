@@ -1,0 +1,2 @@
+epoch,train_cross_entropy,train_perplexity,test_cross_entropy,test_perplexity
+20,0.9924695158654783,2.6978887315940856,0.9044485799877603,2.4705692260699275
